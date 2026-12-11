@@ -35,7 +35,7 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-DB_PATH = "/content/nutrigrow.db"
+DB_PATH = os.path.join(tempfile.gettempdir(), "nutrigrow.db")
 
 # =========================================================
 # MULTILINGUAL UI: English / Kannada / Hindi
