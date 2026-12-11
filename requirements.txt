@@ -1,0 +1,8 @@
+streamlit
+pandas
+plotly
+reportlab
+deep-translator
+streamlit-autorefresh
+SpeechRecognition
+requests
